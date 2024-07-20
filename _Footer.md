@@ -1,1 +1,1 @@
-[Link para Subpágina](My-Title.Test2)
+[Test2](My-Title.Test2)
